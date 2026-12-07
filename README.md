@@ -51,34 +51,15 @@ I enjoy analytical thinking, data processing, machine learning, and data visuali
 
 ## 🚀 Featured Projects
 
-### 🌫️ Delhi AQI Prediction
-**Machine Learning · Python · Data Analysis**
+### 🏗️ Construction Project Cost & Delay Analysis
+**Python · Data Analysis · Data Visualization**
 
-- Trained, evaluated, and tested machine learning models to predict Delhi's Air Quality Index (AQI).
-- Used a prepared dataset and engineered features for model development.
-- Compared model performance using MAE, RMSE, and R-squared to identify the best-performing model.
+- An analytical project focused on understanding why construction projects exceed their estimated budgets and schedules.
+- Analyzes construction-related datasets, including project details, contractors, cost breakdowns, labour, and material prices.
+- Explores factors contributing to project cost overruns and schedule delays.
+- Aims to identify projects that are most at risk of exceeding their planned budget and timeline.
 
-### 💰 Smart Expense Categorizer
-**Python · Django · Data Visualization**
-
-- Expense-management application with user registration, expense entry, and categorization.
-- Includes expense history, search and filtering, budget tracking, and visual reports.
-
-### 🎵 Moodify — Mood-Based Music Recommendation
-**Python · Django**
-
-- Music recommendation application concept that suggests songs based on a user's mood.
-- Explores mood detection and personalized music discovery.
-
-### ❤️ Heart Disease Prediction
-**Python · Machine Learning**
-
-- Machine learning project focused on predicting heart disease from health-related input data.
-
-### ✍️ Signature Forgery Detection
-**Python · TensorFlow · Image Processing**
-
-- Image-based project exploring how to distinguish genuine signatures from forged signatures.
+🔗 **[View Project on GitHub](https://github.com/bineetayadav/Construction-Project-Cost-Delay-Analysis)**
 
 ## 🛠️ Technical Skills
 
