@@ -656,6 +656,24 @@ a {
   gap: 1.35rem;
 }
 
+.projects-grid.single-project {
+  grid-template-columns: minmax(0, 820px);
+}
+
+.project-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 0.4rem;
+}
+
+.project-link {
+  padding: 0.62rem 1.1rem;
+  font-size: 0.88rem;
+}
+
 .project-card {
   padding: 1.55rem;
   display: flex;

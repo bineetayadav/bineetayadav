@@ -122,8 +122,8 @@
             </div>
             <div class="snapshot-metrics">
               <div class="metric">
-                <strong>5</strong>
-                <span>Featured Projects</span>
+                <strong>1</strong>
+                <span>Featured Project</span>
               </div>
               <div class="metric">
                 <strong>2</strong>
@@ -243,119 +243,35 @@
     <!-- Projects -->
     <section class="section" id="projects">
       <div class="container">
-        <div class="section-header-row reveal">
-          <div class="section-heading">
-            <span class="section-kicker">03 / Featured Projects</span>
-            <h2>Hands-On Builds &amp; ML Experiments</h2>
-          </div>
-
-          <div class="filter-group" role="tablist" aria-label="Filter projects by category">
-            <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All</button>
-            <button class="filter-btn" type="button" data-filter="ml" role="tab" aria-selected="false">Machine Learning</button>
-            <button class="filter-btn" type="button" data-filter="web" role="tab" aria-selected="false">Django &amp; Web</button>
-            <button class="filter-btn" type="button" data-filter="cv" role="tab" aria-selected="false">Deep Learning / CV</button>
-          </div>
+        <div class="section-heading reveal">
+          <span class="section-kicker">03 / Featured Project</span>
+          <h2>Applied Data Analysis &amp; Risk Exploration</h2>
         </div>
 
-        <div class="projects-grid">
-          <article class="project-card card reveal" data-category="ml">
+        <div class="projects-grid single-project">
+          <article class="project-card card reveal" data-category="analytics">
             <div class="project-top">
-              <span class="project-emoji" aria-hidden="true">🌫️</span>
-              <span class="project-type">ML · Data Analysis</span>
+              <span class="project-emoji" aria-hidden="true">🏗️</span>
+              <span class="project-type">Python · Data Analysis · Data Visualization</span>
             </div>
-            <h3>Delhi AQI Prediction</h3>
+            <h3>Construction Project Cost &amp; Delay Analysis</h3>
             <p>
-              Trained, evaluated, and tested machine learning models to predict Delhi's Air Quality Index (AQI) using engineered features from prepared environmental datasets.
+              An analytical project focused on understanding why construction projects exceed their estimated budgets and schedules.
             </p>
             <ul class="project-points">
-              <li>Engineered features for regression model development.</li>
-              <li>Benchmarked models using MAE, RMSE, and R² to select the top performer.</li>
+              <li>Analyzes construction-related datasets, including project details, contractors, cost breakdowns, labour, and material prices.</li>
+              <li>Explores factors contributing to project cost overruns and schedule delays.</li>
+              <li>Aims to identify projects that are most at risk of exceeding their planned budget and timeline.</li>
             </ul>
-            <div class="tag-row">
-              <span class="tag">Python</span>
-              <span class="tag">Scikit-learn</span>
-              <span class="tag">Feature Engineering</span>
-              <span class="tag">MAE / RMSE / R²</span>
-            </div>
-          </article>
-
-          <article class="project-card card reveal" data-category="web">
-            <div class="project-top">
-              <span class="project-emoji" aria-hidden="true">💰</span>
-              <span class="project-type">Full-Stack · Analytics</span>
-            </div>
-            <h3>Smart Expense Categorizer</h3>
-            <p>
-              Expense-management web application with user registration, structured expense entry, automated categorization, and interactive financial visibility.
-            </p>
-            <ul class="project-points">
-              <li>Supports expense history, search, filtering, and budget tracking.</li>
-              <li>Includes visual spending reports for personal budget analysis.</li>
-            </ul>
-            <div class="tag-row">
-              <span class="tag">Python</span>
-              <span class="tag">Django</span>
-              <span class="tag">Data Visualization</span>
-              <span class="tag">SQL</span>
-            </div>
-          </article>
-
-          <article class="project-card card reveal" data-category="web">
-            <div class="project-top">
-              <span class="project-emoji" aria-hidden="true">🎵</span>
-              <span class="project-type">Web App · Recommendation</span>
-            </div>
-            <h3>Moodify — Mood-Based Music Recommendation</h3>
-            <p>
-              Music recommendation application concept designed to suggest tailored playlists and songs based on a user's current mood.
-            </p>
-            <ul class="project-points">
-              <li>Explores mood detection workflows and personalized music discovery.</li>
-              <li>Built on a clean Python and Django application structure.</li>
-            </ul>
-            <div class="tag-row">
-              <span class="tag">Python</span>
-              <span class="tag">Django</span>
-              <span class="tag">Recommendation Logic</span>
-            </div>
-          </article>
-
-          <article class="project-card card reveal" data-category="ml">
-            <div class="project-top">
-              <span class="project-emoji" aria-hidden="true">❤️</span>
-              <span class="project-type">Healthcare ML</span>
-            </div>
-            <h3>Heart Disease Prediction</h3>
-            <p>
-              Supervised machine learning classification project focused on predicting heart disease risk from structured clinical and health-related input features.
-            </p>
-            <ul class="project-points">
-              <li>Preprocessed health attributes and evaluated predictive classification models.</li>
-            </ul>
-            <div class="tag-row">
-              <span class="tag">Python</span>
-              <span class="tag">Machine Learning</span>
-              <span class="tag">Classification</span>
-            </div>
-          </article>
-
-          <article class="project-card card reveal" data-category="cv">
-            <div class="project-top">
-              <span class="project-emoji" aria-hidden="true">✍️</span>
-              <span class="project-type">Computer Vision</span>
-            </div>
-            <h3>Signature Forgery Detection</h3>
-            <p>
-              Image-processing and deep learning project exploring automated verification to distinguish authentic signatures from forged ones.
-            </p>
-            <ul class="project-points">
-              <li>Applies image preprocessing and TensorFlow neural networks for visual pattern comparison.</li>
-            </ul>
-            <div class="tag-row">
-              <span class="tag">Python</span>
-              <span class="tag">TensorFlow</span>
-              <span class="tag">OpenCV</span>
-              <span class="tag">Image Processing</span>
+            <div class="project-footer">
+              <div class="tag-row">
+                <span class="tag">Python</span>
+                <span class="tag">Data Analysis</span>
+                <span class="tag">Data Visualization</span>
+              </div>
+              <a href="https://github.com/bineetayadav/Construction-Project-Cost-Delay-Analysis" target="_blank" rel="noopener noreferrer" class="btn btn-primary project-link">
+                🔗 View Project on GitHub
+              </a>
             </div>
           </article>
         </div>
