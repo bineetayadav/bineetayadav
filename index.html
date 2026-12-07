@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bineeta Yadav — AI & Data Science Portfolio</title>
+  <meta name="description" content="Portfolio of Bineeta Yadav — Artificial Intelligence & Data Science student, aspiring Data Analyst & ML enthusiast, and Business Development intern." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="Bineeta Yadav Home">
+        <span class="brand-mark">BY</span>
+        <span class="brand-text">Bineeta Yadav</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle light/dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Open to Data, ML &amp; Business Opportunities
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Bineeta Yadav</span>
+          </h1>
+
+          <p class="hero-typing" aria-live="polite">
+            <span class="mono-prefix">&gt;_</span>
+            <span id="typing-text">Artificial Intelligence &amp; Data Science Student</span><span class="cursor" aria-hidden="true">|</span>
+          </p>
+
+          <p class="hero-summary">
+            B.Tech student specializing in <strong>Artificial Intelligence &amp; Data Science</strong> at SISTec, Bhopal. I blend analytical thinking, machine learning, and data visualization with business development and project coordination to build practical, data-driven solutions.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+            <a href="#contact" class="btn btn-secondary">Let's Connect</a>
+          </div>
+
+          <div class="hero-socials">
+            <a href="https://github.com/bineetayadav" target="_blank" rel="noopener noreferrer" class="social-chip" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.11.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.76 2.68 1.25 3.34.96.1-.74.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+              GitHub
+            </a>
+            <a href="https://linkedin.com/in/bineeta-yadav" target="_blank" rel="noopener noreferrer" class="social-chip" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg>
+              LinkedIn
+            </a>
+            <a href="mailto:bineetayadav13@gmail.com" class="social-chip" aria-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              bineetayadav13@gmail.com
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-card reveal" aria-label="Quick profile snapshot">
+          <div class="card-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="card-filename">profile_snapshot.json</span>
+          </div>
+          <div class="card-body">
+            <div class="snapshot-row">
+              <span class="snapshot-key">Degree</span>
+              <span class="snapshot-val">B.Tech — AI &amp; Data Science</span>
+            </div>
+            <div class="snapshot-row">
+              <span class="snapshot-key">Institute</span>
+              <span class="snapshot-val">SISTec, Bhopal</span>
+            </div>
+            <div class="snapshot-row">
+              <span class="snapshot-key">Current Role</span>
+              <span class="snapshot-val">Data Science Intern @ WeIntern</span>
+            </div>
+            <div class="snapshot-row">
+              <span class="snapshot-key">Location</span>
+              <span class="snapshot-val">Bhopal, MP, India</span>
+            </div>
+            <div class="snapshot-row">
+              <span class="snapshot-key">Languages</span>
+              <span class="snapshot-val">EN · HI · BN · MR</span>
+            </div>
+            <div class="snapshot-metrics">
+              <div class="metric">
+                <strong>5</strong>
+                <span>Featured Projects</span>
+              </div>
+              <div class="metric">
+                <strong>2</strong>
+                <span>Internships</span>
+              </div>
+              <div class="metric">
+                <strong>Black Belt</strong>
+                <span>Karate</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About & Focus -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">01 / About Me</span>
+          <h2>Analytical Mindset Meets Practical Execution</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text card reveal">
+            <p>
+              Hello! I'm <strong>Bineeta Yadav</strong>, a B.Tech student specializing in <strong>Artificial Intelligence &amp; Data Science</strong> at Sagar Institute of Science and Technology (SISTec), Bhopal.
+            </p>
+            <p>
+              I enjoy analytical thinking, data processing, machine learning, and data visualization. I am interested in using technology and data to understand problems and develop practical solutions. Alongside my technical interests, I am exploring <strong>business development, project management, and management-oriented roles</strong>. I am open to both technical and non-technical opportunities where I can learn, contribute, and grow.
+            </p>
+            <ul class="about-highlights">
+              <li><span>🎓</span> B.Tech — Artificial Intelligence &amp; Data Science</li>
+              <li><span>📊</span> Interested in Data Analysis, Machine Learning, and Visualization</li>
+              <li><span>💼</span> Experience in Data Science &amp; Analytics and Business Development</li>
+              <li><span>🚀</span> Open to internship and full-time opportunities</li>
+            </ul>
+          </div>
+
+          <div class="focus-grid">
+            <article class="focus-card card reveal">
+              <div class="focus-icon">📊</div>
+              <h3>Data Analytics &amp; BI</h3>
+              <p>Python, SQL, Power BI, and exploratory data visualization to uncover actionable insights.</p>
+            </article>
+            <article class="focus-card card reveal">
+              <div class="focus-icon">🤖</div>
+              <h3>Machine Learning</h3>
+              <p>Feature engineering, supervised modeling, and rigorous evaluation using MAE, RMSE, and R².</p>
+            </article>
+            <article class="focus-card card reveal">
+              <div class="focus-icon">⚙️</div>
+              <h3>Python &amp; Django Apps</h3>
+              <p>Building structured web tools with authentication, filtering, and visual reporting.</p>
+            </article>
+            <article class="focus-card card reveal">
+              <div class="focus-icon">🧭</div>
+              <h3>Tech &amp; Business</h3>
+              <p>Bridging technical problem-solving with business development, outreach, and project coordination.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">02 / Experience</span>
+          <h2>Internships &amp; Applied Work</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item card reveal">
+            <div class="timeline-meta">
+              <span class="timeline-badge active">September 2026 – Present</span>
+              <span class="timeline-location">Work from Home</span>
+            </div>
+            <h3>Data Science &amp; Analytics Intern</h3>
+            <p class="timeline-org">WeIntern Pvt. Ltd.</p>
+            <ul class="timeline-bullets">
+              <li>Working on data cleaning, analysis, and visualization tasks using Python, Pandas, and NumPy.</li>
+              <li>Applying machine learning techniques and model evaluation to practical datasets.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">Python</span>
+              <span class="tag">Pandas</span>
+              <span class="tag">NumPy</span>
+              <span class="tag">Machine Learning</span>
+              <span class="tag">Data Visualization</span>
+            </div>
+          </article>
+
+          <article class="timeline-item card reveal">
+            <div class="timeline-meta">
+              <span class="timeline-badge">April 2026 – August 2026</span>
+              <span class="timeline-location">Virtual</span>
+            </div>
+            <h3>Business Development Executive Intern</h3>
+            <p class="timeline-org">GS Lab</p>
+            <ul class="timeline-bullets">
+              <li>Supported business development activities and outreach in a virtual team environment.</li>
+              <li>Coordinated tasks and communicated with team members to support project goals.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">Business Development</span>
+              <span class="tag">Outreach</span>
+              <span class="tag">Team Coordination</span>
+              <span class="tag">Communication</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div class="section-heading">
+            <span class="section-kicker">03 / Featured Projects</span>
+            <h2>Hands-On Builds &amp; ML Experiments</h2>
+          </div>
+
+          <div class="filter-group" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter-btn" type="button" data-filter="ml" role="tab" aria-selected="false">Machine Learning</button>
+            <button class="filter-btn" type="button" data-filter="web" role="tab" aria-selected="false">Django &amp; Web</button>
+            <button class="filter-btn" type="button" data-filter="cv" role="tab" aria-selected="false">Deep Learning / CV</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card card reveal" data-category="ml">
+            <div class="project-top">
+              <span class="project-emoji" aria-hidden="true">🌫️</span>
+              <span class="project-type">ML · Data Analysis</span>
+            </div>
+            <h3>Delhi AQI Prediction</h3>
+            <p>
+              Trained, evaluated, and tested machine learning models to predict Delhi's Air Quality Index (AQI) using engineered features from prepared environmental datasets.
+            </p>
+            <ul class="project-points">
+              <li>Engineered features for regression model development.</li>
+              <li>Benchmarked models using MAE, RMSE, and R² to select the top performer.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">Python</span>
+              <span class="tag">Scikit-learn</span>
+              <span class="tag">Feature Engineering</span>
+              <span class="tag">MAE / RMSE / R²</span>
+            </div>
+          </article>
+
+          <article class="project-card card reveal" data-category="web">
+            <div class="project-top">
+              <span class="project-emoji" aria-hidden="true">💰</span>
+              <span class="project-type">Full-Stack · Analytics</span>
+            </div>
+            <h3>Smart Expense Categorizer</h3>
+            <p>
+              Expense-management web application with user registration, structured expense entry, automated categorization, and interactive financial visibility.
+            </p>
+            <ul class="project-points">
+              <li>Supports expense history, search, filtering, and budget tracking.</li>
+              <li>Includes visual spending reports for personal budget analysis.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">Python</span>
+              <span class="tag">Django</span>
+              <span class="tag">Data Visualization</span>
+              <span class="tag">SQL</span>
+            </div>
+          </article>
+
+          <article class="project-card card reveal" data-category="web">
+            <div class="project-top">
+              <span class="project-emoji" aria-hidden="true">🎵</span>
+              <span class="project-type">Web App · Recommendation</span>
+            </div>
+            <h3>Moodify — Mood-Based Music Recommendation</h3>
+            <p>
+              Music recommendation application concept designed to suggest tailored playlists and songs based on a user's current mood.
+            </p>
+            <ul class="project-points">
+              <li>Explores mood detection workflows and personalized music discovery.</li>
+              <li>Built on a clean Python and Django application structure.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">Python</span>
+              <span class="tag">Django</span>
+              <span class="tag">Recommendation Logic</span>
+            </div>
+          </article>
+
+          <article class="project-card card reveal" data-category="ml">
+            <div class="project-top">
+              <span class="project-emoji" aria-hidden="true">❤️</span>
+              <span class="project-type">Healthcare ML</span>
+            </div>
+            <h3>Heart Disease Prediction</h3>
+            <p>
+              Supervised machine learning classification project focused on predicting heart disease risk from structured clinical and health-related input features.
+            </p>
+            <ul class="project-points">
+              <li>Preprocessed health attributes and evaluated predictive classification models.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">Python</span>
+              <span class="tag">Machine Learning</span>
+              <span class="tag">Classification</span>
+            </div>
+          </article>
+
+          <article class="project-card card reveal" data-category="cv">
+            <div class="project-top">
+              <span class="project-emoji" aria-hidden="true">✍️</span>
+              <span class="project-type">Computer Vision</span>
+            </div>
+            <h3>Signature Forgery Detection</h3>
+            <p>
+              Image-processing and deep learning project exploring automated verification to distinguish authentic signatures from forged ones.
+            </p>
+            <ul class="project-points">
+              <li>Applies image preprocessing and TensorFlow neural networks for visual pattern comparison.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">Python</span>
+              <span class="tag">TensorFlow</span>
+              <span class="tag">OpenCV</span>
+              <span class="tag">Image Processing</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">04 / Technical Skills</span>
+          <h2>Tools, Technologies &amp; Core Strengths</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group card reveal">
+            <h3>Programming</h3>
+            <div class="tag-row">
+              <span class="tag">Python</span>
+              <span class="tag">C++</span>
+              <span class="tag">Java</span>
+              <span class="tag">SQL</span>
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+            </div>
+          </div>
+
+          <div class="skill-group card reveal">
+            <h3>Libraries &amp; Frameworks</h3>
+            <div class="tag-row">
+              <span class="tag">Pandas</span>
+              <span class="tag">NumPy</span>
+              <span class="tag">Scikit-learn</span>
+              <span class="tag">TensorFlow</span>
+              <span class="tag">OpenCV</span>
+              <span class="tag">Django</span>
+            </div>
+          </div>
+
+          <div class="skill-group card reveal">
+            <h3>Tools &amp; Platforms</h3>
+            <div class="tag-row">
+              <span class="tag">Git</span>
+              <span class="tag">GitHub</span>
+              <span class="tag">Jupyter Notebook</span>
+              <span class="tag">Google Colab</span>
+              <span class="tag">Power BI</span>
+              <span class="tag">MySQL</span>
+            </div>
+          </div>
+
+          <div class="skill-group card reveal">
+            <h3>Core Skills &amp; OS</h3>
+            <div class="tag-row">
+              <span class="tag">Data Analysis</span>
+              <span class="tag">Machine Learning</span>
+              <span class="tag">Data Cleaning</span>
+              <span class="tag">Model Evaluation</span>
+              <span class="tag">Project Management</span>
+              <span class="tag">Windows</span>
+              <span class="tag">Linux</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Beyond Tech -->
+    <section class="section" id="education">
+      <div class="container two-col">
+        <div>
+          <div class="section-heading reveal">
+            <span class="section-kicker">05 / Education</span>
+            <h2>Academic Background</h2>
+          </div>
+
+          <div class="edu-list">
+            <article class="edu-card card reveal">
+              <span class="edu-year">2023 – Present</span>
+              <h3>B.Tech — Artificial Intelligence &amp; Data Science</h3>
+              <p>Sagar Institute of Science and Technology (SISTec), Bhopal</p>
+            </article>
+            <article class="edu-card card reveal">
+              <span class="edu-year">2020 – 2021</span>
+              <h3>Class XII — Information Technology</h3>
+              <p>Anand Vishwa Gurukul</p>
+            </article>
+            <article class="edu-card card reveal">
+              <span class="edu-year">2018 – 2019</span>
+              <h3>Class X</h3>
+              <p>Vidyaniketan English High School</p>
+            </article>
+          </div>
+        </div>
+
+        <div>
+          <div class="section-heading reveal">
+            <span class="section-kicker">06 / Beyond Tech</span>
+            <h2>Interests &amp; Languages</h2>
+          </div>
+
+          <div class="beyond-card card reveal">
+            <ul class="beyond-list">
+              <li>
+                <span class="beyond-icon">🥋</span>
+                <div>
+                  <strong>Karate Black Belt</strong>
+                  <p>Built discipline, consistency, and perseverance through years of martial arts training.</p>
+                </div>
+              </li>
+              <li>
+                <span class="beyond-icon">🏸</span>
+                <div>
+                  <strong>Badminton</strong>
+                  <p>Active on the court for focus, agility, and competitive teamwork.</p>
+                </div>
+              </li>
+              <li>
+                <span class="beyond-icon">✈️</span>
+                <div>
+                  <strong>Travelling</strong>
+                  <p>Love exploring new places, perspectives, and cultures.</p>
+                </div>
+              </li>
+              <li>
+                <span class="beyond-icon">🎶</span>
+                <div>
+                  <strong>Music</strong>
+                  <p>Enjoys listening to music for creativity and relaxation.</p>
+                </div>
+              </li>
+            </ul>
+
+            <div class="languages-block">
+              <span class="languages-label">Languages Spoken</span>
+              <div class="tag-row">
+                <span class="tag">English</span>
+                <span class="tag">Hindi</span>
+                <span class="tag">Bengali</span>
+                <span class="tag">Marathi</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-box card reveal">
+          <span class="section-kicker">07 / Let's Connect</span>
+          <h2>Open to Collaborations, Internships &amp; Opportunities</h2>
+          <p>
+            I'm always open to connecting with people, learning about new opportunities across Data Science, Analytics, ML, and Business/Management roles, and collaborating on meaningful projects.
+          </p>
+
+          <div class="contact-actions">
+            <a href="mailto:bineetayadav13@gmail.com" class="btn btn-primary">Send Email</a>
+            <button type="button" class="btn btn-secondary" id="copy-email-btn" data-email="bineetayadav13@gmail.com">
+              Copy Email Address
+            </button>
+            <a href="https://linkedin.com/in/bineeta-yadav" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              LinkedIn
+            </a>
+            <a href="https://github.com/bineetayadav" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-quote">"Curious mind, analytical approach, and a passion for turning ideas into meaningful impact."</p>
+      <p class="footer-copy">© <span id="year"></span> Bineeta Yadav · Bhopal, India</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
